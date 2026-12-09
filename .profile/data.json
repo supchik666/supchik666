@@ -1,5 +1,5 @@
 {
- "key": "ccc11cf4",
+ "key": "d80ca2f5",
  "stars": 1,
  "contributions": 77,
  "repos": 11,
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
